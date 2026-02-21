@@ -19,7 +19,7 @@ export default function HeroSection() {
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.8, ease: 'easeOut' },
+      transition: { duration: 0.8 },
     },
   };
 
@@ -34,12 +34,12 @@ export default function HeroSection() {
         animate="visible"
         className="relative z-10 text-center px-4"
       >
-        <motion.h1
-          variants={itemVariants}
-          className="text-6xl md:text-7xl font-playfair mb-6 bg-gradient-to-r from-soft-rose via-slate-100 to-gold-accent bg-clip-text text-transparent"
-        >
-          For My Akka 🤍
-        </motion.h1>
+      <motion.h1
+        variants={itemVariants}
+        className="text-6xl md:text-7xl font-playfair mb-6 bg-gradient-to-r from-soft-rose via-slate-100 to-gold-accent bg-clip-text text-transparent"
+      >
+        For My Akka 🤍
+      </motion.h1>
 
         <motion.p
           variants={itemVariants}
